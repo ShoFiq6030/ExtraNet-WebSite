@@ -34,7 +34,7 @@ export default function WhyChooseUs() {
               Affordable Pricing
             </h3>
             <p className="">
-              Flexible plans starting from ৳599/month. No hidden charges, no
+              Flexible plans starting from ৳500/month. No hidden charges, no
               long-term contracts.
             </p>
           </div>

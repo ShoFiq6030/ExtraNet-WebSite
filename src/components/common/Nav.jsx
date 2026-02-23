@@ -279,7 +279,7 @@ export default function Nav() {
                 </li>
                 <li>
                   <NavLink
-                    to="/pay-bill"
+                    to="https://extranet.yetfix.com/customer_login"
                     className="btn btn-primary w-full text-center"
                     onClick={() => setIsOpen(false)}
                   >

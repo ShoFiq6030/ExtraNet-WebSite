@@ -38,7 +38,7 @@ export default function FeaturedPackages() {
         "Free Installation",
       ],
       popular: true,
-      backgroundColor: "bg-gradient-to-b from-primary-color to-orange-600",
+      backgroundColor: "bg-gray-600",
       textColor: "text-white",
       priceColor: "text-white",
       buttonColor: "bg-yellow-400 text-gray-800 hover:bg-yellow-300",
