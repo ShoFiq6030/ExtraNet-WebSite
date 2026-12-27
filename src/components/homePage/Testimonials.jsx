@@ -17,7 +17,7 @@ export default function Testimonials() {
               reliable. Customer support is very responsive and helpful."
             </p>
             <p className="font-bold text-white">- Karim Ahmed</p>
-            <p className="text-gray-400 text-sm">Dhaka</p>
+            <p className="text-gray-400 text-sm">College Gate,Tongi,Gazipur.</p>
           </div>
           <div className="bg-gray-800 p-6 rounded-lg shadow-md">
             <div className="flex items-center mb-4">
@@ -28,7 +28,7 @@ export default function Testimonials() {
               Best internet quality in our area at a great price!"
             </p>
             <p className="font-bold text-white">- Fatima Khan</p>
-            <p className="text-gray-400 text-sm">Chittagong</p>
+            <p className="text-gray-400 text-sm">Mukterbari,Tongi,Gazipur.</p>
           </div>
           <div className="bg-gray-800 p-6 rounded-lg shadow-md">
             <div className="flex items-center mb-4">
@@ -38,8 +38,8 @@ export default function Testimonials() {
               "Perfect for my business needs. The stability and speed have
               improved our productivity significantly."
             </p>
-            <p className="font-bold text-white">- Rahman Ltd</p>
-            <p className="text-gray-400 text-sm">Sylhet</p>
+            <p className="font-bold text-white">- Rahman</p>
+            <p className="text-gray-400 text-sm">Gazipura,Tongi,Gazipur.</p>
           </div>
         </div>
       </div>

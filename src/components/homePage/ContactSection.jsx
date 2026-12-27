@@ -41,14 +41,16 @@ export default function ContactSection() {
             <div className="text-4xl text-primary-color mb-4">📞</div>
             <h3 className="text-xl font-bold text-white mb-2">Phone</h3>
             <p className="text-gray-300">+880 1407-020485</p>
+            <p className="text-gray-300">+880 1407-020488</p>
+            <p className="text-gray-300">+880 1407-020499</p>
             <p className="text-gray-400 text-sm"></p>
           </div>
 
           <div className="bg-gray-800 p-8 rounded-lg shadow-md text-center">
             <div className="text-4xl text-primary-color mb-4">✉️</div>
             <h3 className="text-xl font-bold text-white mb-2">Email</h3>
-            <p className="text-gray-300">support@extranet.com</p>
-            <p className="text-gray-400 text-sm">info@extranet.com</p>
+            <p className="text-gray-300">support@extranettech.com</p>
+            <p className="text-gray-400 text-sm">info@extranettech.com</p>
           </div>
 
           <div className="bg-gray-800 p-8 rounded-lg shadow-md text-center">

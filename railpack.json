@@ -1,0 +1,16 @@
+{
+  "build": {
+    "builder": "node",
+    "buildCommand": "npm run build"
+  },
+  "run": {
+    "startCommand": "npm run start"
+  },
+  "deploy": {
+    "variables": {
+      "NODE_ENV": "production",
+      "NEXT_TELEMETRY_DISABLED": "1",
+      "PORT": "3002"
+    }
+  }
+}

@@ -4,8 +4,9 @@ import { FaArrowDown } from "react-icons/fa";
 import hero_1 from "../../assets/hero_1.jpg";
 import hero_2 from "../../assets/hero_2.jpg";
 import hero_3 from "../../assets/hero_3.jpg";
+import hero_4 from "../../assets/hero_4.jpeg";
 
-const slides = [hero_1, hero_2, hero_3];
+const slides = [hero_1, hero_2, hero_3, hero_4];
 
 export default function Carousel() {
   const [current, setCurrent] = useState(0);
@@ -48,12 +49,14 @@ export default function Carousel() {
           <div className="w-full h-full bg-black bg-opacity-50 flex items-center">
             {
               <div className="container mx-auto mt-28 md:flex md:justify-between md:items-center w-full h-full px-10 lg:px-40">
-                <h2 className="text-xl md:text-3xl lg:text-6xl font-bold leading-tight lg:leading-normal text-white">
-                  দ্রুত গতির <br />
-                  ইন্টারনেট সংযোগ
-                  <br /> পেতে এখনি <br />
-                  যোগাযোগ করুন।
-                </h2>
+                {index !== 3 && (
+                  <h2 className="text-xl md:text-3xl lg:text-6xl font-bold leading-tight lg:leading-normal text-white">
+                    দ্রুত গতির <br />
+                    ইন্টারনেট সংযোগ
+                    <br /> পেতে এখনি <br />
+                    যোগাযোগ করুন।
+                  </h2>
+                )}
 
                 <button
                   className="btn w-30 text-xs mt-10  lg:w-48  btn-warning bg-primary-color text-white"
